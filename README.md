@@ -1,16 +1,25 @@
-## Hi there 👋
+# Hi 👋 I'm Devansh Sharma
 
-<!--
-**Devanshs7586/Devanshs7586** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🚀 Who Am I
+MCA student and aspiring **AI/ML Engineer** with interest in **Machine Learning, Deep Learning, NLP, and Computer Vision**. I enjoy building AI projects and learning how intelligent systems solve real-world problems.
 
-Here are some ideas to get you started:
+## 🔭 Currently Working On
+- AI/ML projects for real-world applications  
+- Deep Learning and NLP models  
+- LLM applications and RAG systems  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Tools & Technologies
+**Languages:** Python, SQL  
+**AI/ML:** Scikit-learn, TensorFlow, PyTorch, Hugging Face  
+**Data:** Pandas, NumPy, Power BI  
+**Tools:** Git, GitHub, Jupyter, VS Code  
+
+## 📫 How to Reach Me
+
+- LinkedIn: https://www.linkedin.com/in/devansh-sharma7586/
+- Email: devanshs7586@gmail.com
+- GitHub: https://github.com/Devanshs7586
+
+---
+
+⭐ *Always learning, always building AI.*
